@@ -69,5 +69,30 @@ RoomScout was selected because it addresses a real-world problem and provides a 
 ## Outcome: RoomScout was selected as the final project idea for further development
 
 
+2. Individual Contribution – Janhavi Santosh Gulhane
 
+Assigned Responsibility: Problem Identification, Problem Description and Project Goals.
+
+Work Completed
+
+- Studied accommodation-search problems faced by students, professionals and travellers.
+- Identified difficulties in finding affordable rooms, PGs and hostels.
+- Examined issues related to rent, location, facilities and availability.
+- Prepared the problem description and project goals for RoomScout.
+
+1. Short Description of the Problem
+
+Finding suitable and affordable accommodation in a new city is difficult for students, working professionals and travellers. People often use different websites, social media or local contacts to find rooms, PGs and hostels. Information about rent, location, facilities and availability is scattered across different sources, making comparison difficult. RoomScout aims to provide a single platform to search and compare accommodation options easily.
+
+2. Project Goals
+
+1. To provide a centralized platform for finding accommodation.
+2. To help users search rooms according to location and budget.
+3. To display room details, rent, facilities and availability.
+4. To make comparison between different accommodation options easier.
+5. To allow users to submit booking requests.
+
+Outcome
+
+The accommodation-search problem was identified, and five clear project goals were prepared to guide the initial development of RoomScout.
 
