@@ -1,4 +1,6 @@
-M1 ~ ** Problem Description & Project Goals **
+M1 - Project Selection & Promblem Defination
+
+** Problem Description & Project Goals **
 
 • Problem Description
 
@@ -13,7 +15,11 @@ RoomScout aims to reduce the time and effort required to find suitable accommoda
 • Project Goals
 
 1] To provide room searching based on location.
+
 2] To filter rooms according to budget.
+
 3] To display room details and facilities.
+
 4] To allow users to compare available rooms.
+
 5] To provide an online room booking facility.
