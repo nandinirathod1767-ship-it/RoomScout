@@ -96,3 +96,43 @@ Outcome
 
 The accommodation-search problem was identified, and five clear project goals were prepared to guide the initial development of RoomScout.
 
+
+## 3. Individual Contribution – Purva Padmakar Kose
+
+Assigned Responsibility: Identifying project goals, target users, proposed functions and project limitations.
+
+## Work Completed
+
+- Identified the main users of the RoomScout system.
+- Studied the basic requirements of accommodation seekers and property owners.
+- Listed the important functions of ugo the proposed system.
+- Identified the initial scope and limitations of the project.
+
+## 1. Target Users
+
+1. Students: Students searching for affordable accommodation near colleges.
+2. Working Professionals: People looking for rooms near their workplace.
+3. Travellers: People searching for temporary accommodation.
+4. Property Owners: Owners who want to list and rent their rooms, PGs or flats.
+
+## 2. Proposed Functions
+
+- User Registration and Login.
+- Search accommodation by location.
+- Filter rooms according to budget and type.
+- View room details, rent, photographs and facilities.
+- Check accommodation availability.
+- Submit booking requests.
+- Manage property listings.
+
+## 3. Project Limitations
+
+- Internet connection is required to use the platform.
+- Listing accuracy depends on the information provided by property owners.
+- Room availability may change frequently.
+- Final booking confirmation depends on the property owner.
+- Online payment may not be included in the initial version.
+
+## Outcome :
+
+The target users, main system functions and initial limitations of RoomScout were identified. This will help define the project scope and guide its development.
