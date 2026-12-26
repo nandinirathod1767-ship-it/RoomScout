@@ -136,3 +136,173 @@ Assigned Responsibility: Identifying project goals, target users, proposed funct
 ## Outcome :
 
 The target users, main system functions and initial limitations of RoomScout were identified. This will help define the project scope and guide its development.
+
+
+## 4. Consolidated Group Report
+
+### 1. Project Overview
+
+RoomScout is an AI-Powered Intelligent Accommodation Finder and Booking System. It helps students, working professionals and travellers find suitable rooms, PGs, hostels and flats according to their location, budget and requirements.
+
+### 2. Problem Statement
+
+Finding affordable accommodation in a new city is difficult. Information about rent, location, facilities and availability is scattered across different platforms. RoomScout aims to provide a single platform for searching and comparing accommodation options.
+
+### 3. Project Objectives
+
+- To provide a centralized accommodation search platform.
+- To search rooms based on location and budget.
+- To display rent, facilities and availability.
+- To provide accommodation recommendations.
+- To allow users to submit booking requests.
+
+### 4. Target Users
+
+1. Students
+2. Working Professionals
+3. Travellers
+4. Property Owners
+
+### 5. Proposed System Modules
+
+1. User Registration and Login
+2. Accommodation Search
+3. Search Filter
+4. AI Recommendation
+5. Property Details
+6. Booking Management
+7. Admin Management
+
+### 6. System Architecture
+
+             ROOMSCOUT SYSTEM
+                    |
+          ---------------------
+          |                   |
+       USERS                ADMIN
+          |                   |
+    Web Application       Admin Panel
+          |
+    User Authentication
+          |
+    Search and Filter
+          |
+    Accommodation Database
+          |
+    ---------------------
+    |                   |
+ Room Details      AI Recommendation
+    |                   |
+    ---------------------
+          |
+    Booking Management
+          |
+     Property Owner
+          |
+     Booking Status
+          |
+         User
+
+### 7. Booking Process Flowchart
+
+          START
+            |
+      Open RoomScout
+            |
+       Register/Login
+            |
+    Enter Search Details
+            |
+   Search Accommodation
+            |
+      View Results
+            |
+     Select Room
+            |
+   Check Availability
+            |
+     Room Available?
+        /       \
+      NO         YES
+      |           |
+ Search Again   Submit Booking
+                  |
+            Owner Reviews
+                  |
+             Approval?
+              /     \
+            NO       YES
+            |         |
+         Rejected  Confirmed
+              \     /
+                END
+
+### 8. Development Workflow
+
+Problem Identification
+          |
+Requirement Analysis
+          |
+    System Design
+          |
+    Database Design
+          |
+Frontend Development
+          |
+Backend Development
+          |
+ System Integration
+          |
+ Testing and Debugging
+          |
+ Final Implementation
+
+### 9. Scope and Limitations
+
+* Scope
+
+- Centralized accommodation searching.
+- Room comparison.
+- Property listing management.
+- Booking request submission.
+
+* Limitations
+
+- Internet connection is required.
+- Property information depends on owners.
+- Room availability may change.
+- Booking confirmation depends on owners.
+
+### 10. Team Responsibilities
+
+Team Member| Responsibility
+Nandini Sadanand Rathod| Problem Identification and Project Selection
+Janhavi Gulhane| Problem Description and Project Goals
+Purva Kose| Target Users, Functions and Limitations
+
+### 11. Week 1 Project Status and  Next Steps
+
+- The team completed problem identification, brainstorming, project selection, goal definition, target user identification
+  and initial project planning.
+- Finalize project requirements.
+- Prepare database design.
+- Design user interface.
+- Select development technologies.
+- Begin project development.
+
+### 12. References
+
+1. Google – Research on Online Accommodation Finding and Booking Systems.
+2. Airbnb – Study of Property Listing and Accommodation Search Features.
+3. Booking.com – Study of Room Search, Filters and Booking Process.
+4. Research papers related to AI-Based Recommendation Systems.
+5. Documentation related to HTML, CSS, JavaScript and Database Management.
+6. NEXCAMP – Week 1 Project Documentation Guidelines.
+
+### 13. Conclusion
+
+The team successfully completed the initial planning of RoomScout. The project objectives, target users, proposed modules and system workflow were identified. This will provide a foundation for the next development stages.
+
+
+
+
